@@ -1,0 +1,19 @@
+{
+  "name": "statsphere",
+  "description": "Monorepo for the StatSphere platform",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "db:push": "bun run --filter database db:push"
+  },
+  "devDependencies": {
+    "turbo": "latest"
+  }
+}
