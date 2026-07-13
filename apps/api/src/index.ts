@@ -16,6 +16,7 @@ app.get('/', (c) => c.text('StatSphere API'));
 
 app.route('/dashboard', dashboardRoutes);
 
+// The default fallback port if the PORT environment variable is not provided
 const DEFAULT_PORT = 3000;
 
 export default {
