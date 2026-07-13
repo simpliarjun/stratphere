@@ -5,9 +5,6 @@
  * @param daysInactive The number of days the user has been inactive.
  * @returns The new decayed score rounded to the nearest integer.
  */
-/**
- * Computes the score decay based on days of inactivity using a logarithmic decay function.
- */
 export const computeScoreDecay = (baseScore: number, daysInactive: number): number => {
   const decayFactor = Math.max(0.4, 1.0 - 0.15 * Math.log10(1 + daysInactive / 30));
   return Math.round(baseScore * decayFactor);
@@ -23,6 +20,12 @@ export const PLATFORM_WEIGHTS: Record<string, number> = {
   gitlab: 0.10
 };
 
+/**
+ * Calculates a composite score based on individual platform scores and their respective weights.
+ *
+ * @param platformScores A record of platform names to their respective scores.
+ * @returns The calculated composite score rounded to the nearest integer.
+ */
 export const calculateCompositeScore = (platformScores: Record<string, number>): number => {
   // Simplified placeholder calculation
   let total = 0;
