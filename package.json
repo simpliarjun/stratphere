@@ -2,6 +2,7 @@
   "name": "statsphere",
   "description": "Monorepo for the StatSphere platform",
   "private": true,
+  "license": "MIT",
   "workspaces": [
     "apps/*",
     "packages/*"
